@@ -1,0 +1,12 @@
+# OpenAI API Key
+OPENAI_API_KEY=sk-your-openai-key-here
+
+# Clash Royale API Key (get from https://developer.clashroyale.com)
+CLASH_KEY=your-clash-royale-api-key-here
+
+# FastAPI Base URL (default for local development)
+FASTAPI_BASE_URL=http://localhost:8000
+
+# Optional: Model configuration
+DEFAULT_MODEL=gpt-4o-mini
+DEFAULT_TEMPERATURE=0.7

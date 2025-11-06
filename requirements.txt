@@ -1,0 +1,25 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+httpx==0.25.1
+python-dotenv==1.0.0
+pydantic==2.8.2
+
+# LangChain - Compatible versions for Python 3.12
+langchain==0.2.16
+langchain-openai==0.1.25
+langchain-core==0.2.40
+langchain-community==0.2.16
+langchain-text-splitters==0.2.4
+openai==1.45.0
+
+# Streamlit
+streamlit==1.29.0
+
+# Additional utilities
+python-multipart==0.0.6
+aiofiles==23.2.1
+
+# Compatibility fixes
+typing-extensions>=4.8.0
+pydantic-core>=2.20.0
